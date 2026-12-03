@@ -1,3 +1,2 @@
-<img width="883" height="409" alt="Без названия" src="https://github.com/user-attachments/assets/d2e38f54-ad16-4b75-9abf-ff9083656391" />
-# so4neNbkO
 todolist
+<img width="806" height="338" alt="image" src="https://github.com/user-attachments/assets/3f69ebfc-51b4-45f1-8798-4614ddf0705b" />
